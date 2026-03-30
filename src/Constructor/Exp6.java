@@ -1,3 +1,5 @@
+package Constructor;
+
 class ParentClass
 {
 //    Level 1: Parent
@@ -42,7 +44,7 @@ class Sum extends Child1
 }
 class Difference extends ParentClass
 {
-//    Level 2: heirachy
+//    Level 2: hierarchy
     int sub;
     Difference(int x, int y)
     {
